@@ -1,0 +1,2157 @@
+{
+  "@@locale": "en",
+  "aboutVersion": "CampusLife 1.0.0 • offline & private",
+  "@aboutVersion": {
+    "description": "aboutVersion"
+  },
+  "actionAdd": "Add",
+  "@actionAdd": {
+    "description": "actionAdd"
+  },
+  "actionBack": "Back",
+  "@actionBack": {
+    "description": "actionBack"
+  },
+  "actionCancel": "Cancel",
+  "@actionCancel": {
+    "description": "actionCancel"
+  },
+  "actionClear": "Clear",
+  "@actionClear": {
+    "description": "actionClear"
+  },
+  "actionClose": "Close",
+  "@actionClose": {
+    "description": "actionClose"
+  },
+  "actionConfirm": "Confirm",
+  "@actionConfirm": {
+    "description": "actionConfirm"
+  },
+  "actionDecrease": "Decrease",
+  "@actionDecrease": {
+    "description": "actionDecrease"
+  },
+  "actionDelete": "Delete",
+  "@actionDelete": {
+    "description": "actionDelete"
+  },
+  "actionDone": "Done",
+  "@actionDone": {
+    "description": "actionDone"
+  },
+  "actionEdit": "Edit",
+  "@actionEdit": {
+    "description": "actionEdit"
+  },
+  "actionExtend": "Extend deadline",
+  "@actionExtend": {
+    "description": "actionExtend"
+  },
+  "actionGetStarted": "Get started",
+  "@actionGetStarted": {
+    "description": "actionGetStarted"
+  },
+  "actionIncrease": "Increase",
+  "@actionIncrease": {
+    "description": "actionIncrease"
+  },
+  "actionMarkDone": "Mark as done",
+  "@actionMarkDone": {
+    "description": "actionMarkDone"
+  },
+  "actionMore": "More",
+  "@actionMore": {
+    "description": "actionMore"
+  },
+  "actionNext": "Next",
+  "@actionNext": {
+    "description": "actionNext"
+  },
+  "actionPrevious": "Previous",
+  "@actionPrevious": {
+    "description": "actionPrevious"
+  },
+  "actionRemove": "Remove",
+  "@actionRemove": {
+    "description": "actionRemove"
+  },
+  "actionReopen": "Reopen",
+  "@actionReopen": {
+    "description": "actionReopen"
+  },
+  "actionSave": "Save",
+  "@actionSave": {
+    "description": "actionSave"
+  },
+  "actionUndo": "Undo",
+  "@actionUndo": {
+    "description": "actionUndo"
+  },
+  "activeAssignmentsCount": "{n} active assignments",
+  "@activeAssignmentsCount": {
+    "description": "activeAssignmentsCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "activeSemesterTag": "Current term",
+  "@activeSemesterTag": {
+    "description": "activeSemesterTag"
+  },
+  "activeSemesterValue": "{title} (active)",
+  "@activeSemesterValue": {
+    "description": "activeSemesterValue",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "agendaEmptyMessage": "No class, deadline, exam or event on this day.",
+  "@agendaEmptyMessage": {
+    "description": "agendaEmptyMessage"
+  },
+  "agendaEmptyTitle": "Nothing planned",
+  "@agendaEmptyTitle": {
+    "description": "agendaEmptyTitle"
+  },
+  "agendaFor": "Events & plans for {date}:",
+  "@agendaFor": {
+    "description": "agendaFor",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "allAssignments": "All assignments",
+  "@allAssignments": {
+    "description": "allAssignments"
+  },
+  "appBrandName": "CampusLife",
+  "@appBrandName": {
+    "description": "appBrandName"
+  },
+  "appName": "CampusLife",
+  "@appName": {
+    "description": "appName"
+  },
+  "archivedEmpty": "No archived semester yet.",
+  "@archivedEmpty": {
+    "description": "archivedEmpty"
+  },
+  "archivedFootnote": "Archived semesters are kept for reference and cannot be edited.",
+  "@archivedFootnote": {
+    "description": "archivedFootnote"
+  },
+  "archivedNoCourses": "This semester has no courses.",
+  "@archivedNoCourses": {
+    "description": "archivedNoCourses"
+  },
+  "archivedReadOnly": "Archived ({semester}) — read-only",
+  "@archivedReadOnly": {
+    "description": "archivedReadOnly",
+    "placeholders": {
+      "semester": {
+        "type": "String"
+      }
+    }
+  },
+  "archivedReadOnlyShort": "Archived • read-only",
+  "@archivedReadOnlyShort": {
+    "description": "archivedReadOnlyShort"
+  },
+  "archivedSemesters": "Previous archived semesters:",
+  "@archivedSemesters": {
+    "description": "archivedSemesters"
+  },
+  "assignedDateLabel": "Assigned on",
+  "@assignedDateLabel": {
+    "description": "assignedDateLabel"
+  },
+  "assignmentAdd": "New assignment",
+  "@assignmentAdd": {
+    "description": "assignmentAdd"
+  },
+  "assignmentCompletedMessage": "Marked as completed",
+  "@assignmentCompletedMessage": {
+    "description": "assignmentCompletedMessage"
+  },
+  "assignmentDeleteMessage": "The assignment, its checklist, extension history and reminder will be deleted.",
+  "@assignmentDeleteMessage": {
+    "description": "assignmentDeleteMessage"
+  },
+  "assignmentEdit": "Edit assignment",
+  "@assignmentEdit": {
+    "description": "assignmentEdit"
+  },
+  "assignmentReopenedMessage": "Assignment reopened",
+  "@assignmentReopenedMessage": {
+    "description": "assignmentReopenedMessage"
+  },
+  "assignmentTitle": "Assignment",
+  "@assignmentTitle": {
+    "description": "assignmentTitle"
+  },
+  "assignmentTitleHint": "e.g. Assignment 3: AVL trees",
+  "@assignmentTitleHint": {
+    "description": "assignmentTitleHint"
+  },
+  "assignmentTitleLabel": "Title",
+  "@assignmentTitleLabel": {
+    "description": "assignmentTitleLabel"
+  },
+  "assignmentsCount": "{n} tasks",
+  "@assignmentsCount": {
+    "description": "assignmentsCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "assignmentsEmptyMessage": "Add assignments with a question checklist to track progress.",
+  "@assignmentsEmptyMessage": {
+    "description": "assignmentsEmptyMessage"
+  },
+  "assignmentsEmptyTitle": "No assignments",
+  "@assignmentsEmptyTitle": {
+    "description": "assignmentsEmptyTitle"
+  },
+  "atTime": "at {time}",
+  "@atTime": {
+    "description": "atTime",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "biometricUnavailable": "Fingerprint is not available on this device",
+  "@biometricUnavailable": {
+    "description": "biometricUnavailable"
+  },
+  "brandLatin": "CampusLife",
+  "@brandLatin": {
+    "description": "brandLatin"
+  },
+  "calendarClearFilter": "Clear filters",
+  "@calendarClearFilter": {
+    "description": "calendarClearFilter"
+  },
+  "calendarFilter": "Filter",
+  "@calendarFilter": {
+    "description": "calendarFilter"
+  },
+  "calendarGregorian": "Gregorian",
+  "@calendarGregorian": {
+    "description": "calendarGregorian"
+  },
+  "calendarJalali": "Solar Hijri",
+  "@calendarJalali": {
+    "description": "calendarJalali"
+  },
+  "calendarMonthView": "Month",
+  "@calendarMonthView": {
+    "description": "calendarMonthView"
+  },
+  "calendarMonths": "January,February,March,April,May,June,July,August,September,October,November,December",
+  "@calendarMonths": {
+    "description": "calendarMonths"
+  },
+  "calendarMonthsShort": "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec",
+  "@calendarMonthsShort": {
+    "description": "calendarMonthsShort"
+  },
+  "calendarTitle": "Academic calendar",
+  "@calendarTitle": {
+    "description": "calendarTitle"
+  },
+  "calendarWeekView": "Week",
+  "@calendarWeekView": {
+    "description": "calendarWeekView"
+  },
+  "calendarWeekdays": "Saturday,Sunday,Monday,Tuesday,Wednesday,Thursday,Friday",
+  "@calendarWeekdays": {
+    "description": "calendarWeekdays"
+  },
+  "calendarWeekdaysCompact": "Sat,Sun,Mon,Tue,Wed,Thu,Fri",
+  "@calendarWeekdaysCompact": {
+    "description": "calendarWeekdaysCompact"
+  },
+  "calendarWeekdaysShort": "Sa,Su,Mo,Tu,We,Th,Fr",
+  "@calendarWeekdaysShort": {
+    "description": "calendarWeekdaysShort"
+  },
+  "categoryAcademic": "Academic",
+  "@categoryAcademic": {
+    "description": "categoryAcademic"
+  },
+  "categoryCultural": "Cultural",
+  "@categoryCultural": {
+    "description": "categoryCultural"
+  },
+  "categoryOther": "Other",
+  "@categoryOther": {
+    "description": "categoryOther"
+  },
+  "categoryPersonal": "Personal",
+  "@categoryPersonal": {
+    "description": "categoryPersonal"
+  },
+  "categorySeminar": "Seminar",
+  "@categorySeminar": {
+    "description": "categorySeminar"
+  },
+  "categorySports": "Sports",
+  "@categorySports": {
+    "description": "categorySports"
+  },
+  "categoryWorkshop": "Workshop",
+  "@categoryWorkshop": {
+    "description": "categoryWorkshop"
+  },
+  "checklistAdd": "Add item",
+  "@checklistAdd": {
+    "description": "checklistAdd"
+  },
+  "checklistEmpty": "No checklist items yet.",
+  "@checklistEmpty": {
+    "description": "checklistEmpty"
+  },
+  "checklistHeader": "Checklist ({done} of {total} done):",
+  "@checklistHeader": {
+    "description": "checklistHeader",
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "checklistItemHint": "e.g. Question 1: BST insert",
+  "@checklistItemHint": {
+    "description": "checklistItemHint"
+  },
+  "checklistLabel": "Questions / steps",
+  "@checklistLabel": {
+    "description": "checklistLabel"
+  },
+  "chipWithCount": "{label} ({n})",
+  "@chipWithCount": {
+    "description": "chipWithCount",
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "classOf": "{course} class",
+  "@classOf": {
+    "description": "classOf",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      }
+    }
+  },
+  "classroomLabel": "Room",
+  "@classroomLabel": {
+    "description": "classroomLabel"
+  },
+  "conflictMessage": "This session overlaps with: {names}. Save anyway?",
+  "@conflictMessage": {
+    "description": "conflictMessage",
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "conflictSaveAnyway": "Save anyway",
+  "@conflictSaveAnyway": {
+    "description": "conflictSaveAnyway"
+  },
+  "conflictTitle": "Time conflict",
+  "@conflictTitle": {
+    "description": "conflictTitle"
+  },
+  "courseAdd": "Add new course",
+  "@courseAdd": {
+    "description": "courseAdd"
+  },
+  "courseCodeHint": "e.g. CE-204",
+  "@courseCodeHint": {
+    "description": "courseCodeHint"
+  },
+  "courseCodeInstructor": "Code {code} • {instructor}",
+  "@courseCodeInstructor": {
+    "description": "courseCodeInstructor",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "instructor": {
+        "type": "String"
+      }
+    }
+  },
+  "courseCodeLabel": "Course code",
+  "@courseCodeLabel": {
+    "description": "courseCodeLabel"
+  },
+  "courseColorLabel": "Course colour",
+  "@courseColorLabel": {
+    "description": "courseColorLabel"
+  },
+  "courseCreated": "Course added",
+  "@courseCreated": {
+    "description": "courseCreated"
+  },
+  "courseCreditsLabel": "Credits",
+  "@courseCreditsLabel": {
+    "description": "courseCreditsLabel"
+  },
+  "courseDeleteMessage": "Its sessions, assignments, projects, exams and reminders will be deleted too.",
+  "@courseDeleteMessage": {
+    "description": "courseDeleteMessage"
+  },
+  "courseDeleteTitle": "Delete course?",
+  "@courseDeleteTitle": {
+    "description": "courseDeleteTitle"
+  },
+  "courseDetailsTitle": "Course details",
+  "@courseDetailsTitle": {
+    "description": "courseDetailsTitle"
+  },
+  "courseEdit": "Edit course",
+  "@courseEdit": {
+    "description": "courseEdit"
+  },
+  "courseInstructorHint": "e.g. Dr. Mohammadi",
+  "@courseInstructorHint": {
+    "description": "courseInstructorHint"
+  },
+  "courseInstructorLabel": "Instructor",
+  "@courseInstructorLabel": {
+    "description": "courseInstructorLabel"
+  },
+  "courseLabel": "Course: {title}",
+  "@courseLabel": {
+    "description": "courseLabel",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "courseLabelField": "Course",
+  "@courseLabelField": {
+    "description": "courseLabelField"
+  },
+  "courseRoomHint": "e.g. Room 102",
+  "@courseRoomHint": {
+    "description": "courseRoomHint"
+  },
+  "courseRoomLabel": "Default room",
+  "@courseRoomLabel": {
+    "description": "courseRoomLabel"
+  },
+  "courseTitleHint": "e.g. Data Structures",
+  "@courseTitleHint": {
+    "description": "courseTitleHint"
+  },
+  "courseTitleLabel": "Course name",
+  "@courseTitleLabel": {
+    "description": "courseTitleLabel"
+  },
+  "coursesCount": "{n} courses",
+  "@coursesCount": {
+    "description": "coursesCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "coursesEmptyMessage": "No course has been defined for this semester yet",
+  "@coursesEmptyMessage": {
+    "description": "coursesEmptyMessage"
+  },
+  "coursesEmptyTitle": "No courses yet",
+  "@coursesEmptyTitle": {
+    "description": "coursesEmptyTitle"
+  },
+  "coursesFilterEmpty": "No course matches this filter.",
+  "@coursesFilterEmpty": {
+    "description": "coursesFilterEmpty"
+  },
+  "coursesSearchHint": "Search course name, code or instructor…",
+  "@coursesSearchHint": {
+    "description": "coursesSearchHint"
+  },
+  "coursesSubtitle": "{n} active courses • {credits} credits",
+  "@coursesSubtitle": {
+    "description": "coursesSubtitle",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "credits": {
+        "type": "String"
+      }
+    }
+  },
+  "coursesTitle": "Courses",
+  "@coursesTitle": {
+    "description": "coursesTitle"
+  },
+  "creditsCount": "{n} credits",
+  "@creditsCount": {
+    "description": "creditsCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "currentTime": "Now {time}",
+  "@currentTime": {
+    "description": "currentTime",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "dashboardEmptyMessage": "Add your courses to see classes, deadlines and exams here.",
+  "@dashboardEmptyMessage": {
+    "description": "dashboardEmptyMessage"
+  },
+  "dataSubtitle": "Fully offline SQLite storage",
+  "@dataSubtitle": {
+    "description": "dataSubtitle"
+  },
+  "dataSubtitleShort": "Backup, restore & reset",
+  "@dataSubtitleShort": {
+    "description": "dataSubtitleShort"
+  },
+  "dataTitle": "Database & data management",
+  "@dataTitle": {
+    "description": "dataTitle"
+  },
+  "dataTitleShort": "Offline backup",
+  "@dataTitleShort": {
+    "description": "dataTitleShort"
+  },
+  "dateLabel": "Date",
+  "@dateLabel": {
+    "description": "dateLabel"
+  },
+  "dayLabel": "Day",
+  "@dayLabel": {
+    "description": "dayLabel"
+  },
+  "daysAgo": "{n} days ago",
+  "@daysAgo": {
+    "description": "daysAgo",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "daysLeft": "{n} days left",
+  "@daysLeft": {
+    "description": "daysLeft",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "daysRemainingShort": "days left",
+  "@daysRemainingShort": {
+    "description": "daysRemainingShort"
+  },
+  "deadlineExtendedLabel": "Deadline {original} → {extended}",
+  "@deadlineExtendedLabel": {
+    "description": "deadlineExtendedLabel",
+    "placeholders": {
+      "original": {
+        "type": "String"
+      },
+      "extended": {
+        "type": "String"
+      }
+    }
+  },
+  "deadlineFieldLabel": "Deadline",
+  "@deadlineFieldLabel": {
+    "description": "deadlineFieldLabel"
+  },
+  "deadlineLabel": "Deadline: {date}",
+  "@deadlineLabel": {
+    "description": "deadlineLabel",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteConfirmMessage": "This cannot be undone.",
+  "@deleteConfirmMessage": {
+    "description": "deleteConfirmMessage"
+  },
+  "deleteConfirmTitle": "Delete this item?",
+  "@deleteConfirmTitle": {
+    "description": "deleteConfirmTitle"
+  },
+  "deletedMessage": "Deleted",
+  "@deletedMessage": {
+    "description": "deletedMessage"
+  },
+  "descriptionHint": "Optional details…",
+  "@descriptionHint": {
+    "description": "descriptionHint"
+  },
+  "descriptionLabel": "Description",
+  "@descriptionLabel": {
+    "description": "descriptionLabel"
+  },
+  "dueToday": "Today",
+  "@dueToday": {
+    "description": "dueToday"
+  },
+  "dueTomorrow": "Tomorrow",
+  "@dueTomorrow": {
+    "description": "dueTomorrow"
+  },
+  "durationLabel": "Duration",
+  "@durationLabel": {
+    "description": "durationLabel"
+  },
+  "endSemester": "End & archive semester",
+  "@endSemester": {
+    "description": "endSemester"
+  },
+  "endSemesterConfirm": "Archive & start new",
+  "@endSemesterConfirm": {
+    "description": "endSemesterConfirm"
+  },
+  "endSemesterMessage": "All courses and activities of this term are kept read-only in the archive. Unfinished items are not carried over; the new term starts empty.",
+  "@endSemesterMessage": {
+    "description": "endSemesterMessage"
+  },
+  "endSemesterTitle": "End and archive this semester?",
+  "@endSemesterTitle": {
+    "description": "endSemesterTitle"
+  },
+  "endTimeLabel": "End",
+  "@endTimeLabel": {
+    "description": "endTimeLabel"
+  },
+  "errorTitle": "Something went wrong",
+  "@errorTitle": {
+    "description": "errorTitle"
+  },
+  "eventAdd": "New event",
+  "@eventAdd": {
+    "description": "eventAdd"
+  },
+  "eventAlertTitle": "{title} ({left})",
+  "@eventAlertTitle": {
+    "description": "eventAlertTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "eventCategoryLabel": "Category",
+  "@eventCategoryLabel": {
+    "description": "eventCategoryLabel"
+  },
+  "eventDateLabel": "Date & time",
+  "@eventDateLabel": {
+    "description": "eventDateLabel"
+  },
+  "eventDeleteMessage": "The event and its reminder will be deleted.",
+  "@eventDeleteMessage": {
+    "description": "eventDeleteMessage"
+  },
+  "eventEdit": "Edit event",
+  "@eventEdit": {
+    "description": "eventEdit"
+  },
+  "eventLocationHint": "Venue or link",
+  "@eventLocationHint": {
+    "description": "eventLocationHint"
+  },
+  "eventLocationLabel": "Location",
+  "@eventLocationLabel": {
+    "description": "eventLocationLabel"
+  },
+  "eventOrganizerHint": "Optional",
+  "@eventOrganizerHint": {
+    "description": "eventOrganizerHint"
+  },
+  "eventOrganizerLabel": "Organizer",
+  "@eventOrganizerLabel": {
+    "description": "eventOrganizerLabel"
+  },
+  "eventPosterChange": "Change poster",
+  "@eventPosterChange": {
+    "description": "eventPosterChange"
+  },
+  "eventPosterLabel": "Poster",
+  "@eventPosterLabel": {
+    "description": "eventPosterLabel"
+  },
+  "eventPosterPick": "Choose a poster",
+  "@eventPosterPick": {
+    "description": "eventPosterPick"
+  },
+  "eventTitle": "Event",
+  "@eventTitle": {
+    "description": "eventTitle"
+  },
+  "eventTitleHint": "e.g. Quantum computing seminar",
+  "@eventTitleHint": {
+    "description": "eventTitleHint"
+  },
+  "eventTitleLabel": "Event title",
+  "@eventTitleLabel": {
+    "description": "eventTitleLabel"
+  },
+  "examAdd": "New exam / quiz",
+  "@examAdd": {
+    "description": "examAdd"
+  },
+  "examAlertTitle": "{title} ({left})",
+  "@examAlertTitle": {
+    "description": "examAlertTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "left": {
+        "type": "String"
+      }
+    }
+  },
+  "examDateLabel": "Date & time",
+  "@examDateLabel": {
+    "description": "examDateLabel"
+  },
+  "examDeleteMessage": "The exam and its reminder will be deleted.",
+  "@examDeleteMessage": {
+    "description": "examDeleteMessage"
+  },
+  "examDone": "Held",
+  "@examDone": {
+    "description": "examDone"
+  },
+  "examEdit": "Edit exam",
+  "@examEdit": {
+    "description": "examEdit"
+  },
+  "examPrepLabel": "Preparation",
+  "@examPrepLabel": {
+    "description": "examPrepLabel"
+  },
+  "examRoomHint": "e.g. Exam hall 2",
+  "@examRoomHint": {
+    "description": "examRoomHint"
+  },
+  "examRoomLabel": "Room",
+  "@examRoomLabel": {
+    "description": "examRoomLabel"
+  },
+  "examSeatHint": "Optional",
+  "@examSeatHint": {
+    "description": "examSeatHint"
+  },
+  "examSeatLabel": "Seat number",
+  "@examSeatLabel": {
+    "description": "examSeatLabel"
+  },
+  "examTitle": "Exam",
+  "@examTitle": {
+    "description": "examTitle"
+  },
+  "examTitleHint": "e.g. OS midterm",
+  "@examTitleHint": {
+    "description": "examTitleHint"
+  },
+  "examTitleLabel": "Title",
+  "@examTitleLabel": {
+    "description": "examTitleLabel"
+  },
+  "examTopicsHint": "Comma separated, e.g. CPU scheduling, deadlock",
+  "@examTopicsHint": {
+    "description": "examTopicsHint"
+  },
+  "examTopicsLabel": "Topics",
+  "@examTopicsLabel": {
+    "description": "examTopicsLabel"
+  },
+  "examTypeFinal": "Final exam",
+  "@examTypeFinal": {
+    "description": "examTypeFinal"
+  },
+  "examTypeLabel": "Type",
+  "@examTypeLabel": {
+    "description": "examTypeLabel"
+  },
+  "examTypeMidterm": "Midterm",
+  "@examTypeMidterm": {
+    "description": "examTypeMidterm"
+  },
+  "examTypeQuiz": "Quiz",
+  "@examTypeQuiz": {
+    "description": "examTypeQuiz"
+  },
+  "examsCount": "{n} upcoming exams",
+  "@examsCount": {
+    "description": "examsCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "examsEmptyMessage": "Add midterms, finals and quizzes to get countdowns and reminders.",
+  "@examsEmptyMessage": {
+    "description": "examsEmptyMessage"
+  },
+  "examsEmptyTitle": "No exams or quizzes",
+  "@examsEmptyTitle": {
+    "description": "examsEmptyTitle"
+  },
+  "exportBody": "Saves every table to a JSON file you can share or keep.",
+  "@exportBody": {
+    "description": "exportBody"
+  },
+  "exportButton": "Download full JSON backup",
+  "@exportButton": {
+    "description": "exportButton"
+  },
+  "exportDone": "Backup file created",
+  "@exportDone": {
+    "description": "exportDone"
+  },
+  "exportShareSubject": "CampusLife backup",
+  "@exportShareSubject": {
+    "description": "exportShareSubject"
+  },
+  "exportTitle": "Backup (Export JSON):",
+  "@exportTitle": {
+    "description": "exportTitle"
+  },
+  "extendMustBeLater": "Pick a time after {date}",
+  "@extendMustBeLater": {
+    "description": "extendMustBeLater",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "extendNew": "New: {date}",
+  "@extendNew": {
+    "description": "extendNew",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "extendOriginal": "Original: {date}",
+  "@extendOriginal": {
+    "description": "extendOriginal",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "extendReasonHint": "e.g. Instructor's approval",
+  "@extendReasonHint": {
+    "description": "extendReasonHint"
+  },
+  "extendReasonLabel": "Reason / notes",
+  "@extendReasonLabel": {
+    "description": "extendReasonLabel"
+  },
+  "extendSubmit": "Save extension",
+  "@extendSubmit": {
+    "description": "extendSubmit"
+  },
+  "extendSuccess": "Deadline extended",
+  "@extendSuccess": {
+    "description": "extendSuccess"
+  },
+  "extendTitle": "Extend deadline",
+  "@extendTitle": {
+    "description": "extendTitle"
+  },
+  "extendedDeadlineLabel": "Extended deadline",
+  "@extendedDeadlineLabel": {
+    "description": "extendedDeadlineLabel"
+  },
+  "extendedUntil": "Extended to {date}",
+  "@extendedUntil": {
+    "description": "extendedUntil",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "extensionFromTo": "{from} → {to}",
+  "@extensionFromTo": {
+    "description": "extensionFromTo",
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "extensionHistory": "Extension history",
+  "@extensionHistory": {
+    "description": "extensionHistory"
+  },
+  "filterAll": "All",
+  "@filterAll": {
+    "description": "filterAll"
+  },
+  "filterByCourse": "Course",
+  "@filterByCourse": {
+    "description": "filterByCourse"
+  },
+  "filterByType": "Activity type",
+  "@filterByType": {
+    "description": "filterByType"
+  },
+  "filterToday": "Class today",
+  "@filterToday": {
+    "description": "filterToday"
+  },
+  "filterWithExam": "Upcoming exam",
+  "@filterWithExam": {
+    "description": "filterWithExam"
+  },
+  "filterWithProject": "With project",
+  "@filterWithProject": {
+    "description": "filterWithProject"
+  },
+  "gpaValue": "GPA {gpa}",
+  "@gpaValue": {
+    "description": "gpaValue",
+    "placeholders": {
+      "gpa": {
+        "type": "String"
+      }
+    }
+  },
+  "greeting": "Welcome, {name} 👋",
+  "@greeting": {
+    "description": "greeting",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingAnonymous": "Welcome 👋",
+  "@greetingAnonymous": {
+    "description": "greetingAnonymous"
+  },
+  "importBody": "Replaces all current data with a CampusLife JSON backup.",
+  "@importBody": {
+    "description": "importBody"
+  },
+  "importButton": "Choose JSON backup & restore",
+  "@importButton": {
+    "description": "importButton"
+  },
+  "importConfirm": "Replace & restore",
+  "@importConfirm": {
+    "description": "importConfirm"
+  },
+  "importConfirmMessage": "The backup has {semesters} semesters, {courses} courses and {records} records. Current data will be replaced.",
+  "@importConfirmMessage": {
+    "description": "importConfirmMessage",
+    "placeholders": {
+      "semesters": {
+        "type": "String"
+      },
+      "courses": {
+        "type": "String"
+      },
+      "records": {
+        "type": "String"
+      }
+    }
+  },
+  "importConfirmTitle": "Replace all data?",
+  "@importConfirmTitle": {
+    "description": "importConfirmTitle"
+  },
+  "importDone": "Backup restored",
+  "@importDone": {
+    "description": "importDone"
+  },
+  "importInvalid": "Invalid backup file: {reason}",
+  "@importInvalid": {
+    "description": "importInvalid",
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "importTitle": "Restore (Restore Backup):",
+  "@importTitle": {
+    "description": "importTitle"
+  },
+  "instructorLabel": "Instructor: {name}",
+  "@instructorLabel": {
+    "description": "instructorLabel",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "kpiActiveAssignments": "Pending tasks",
+  "@kpiActiveAssignments": {
+    "description": "kpiActiveAssignments"
+  },
+  "kpiCredits": "Active credits",
+  "@kpiCredits": {
+    "description": "kpiCredits"
+  },
+  "kpiGpa": "Cumulative GPA",
+  "@kpiGpa": {
+    "description": "kpiGpa"
+  },
+  "languageEnglishHint": "Gregorian calendar • Inter font",
+  "@languageEnglishHint": {
+    "description": "languageEnglishHint"
+  },
+  "languageEnglishLong": "English (LTR • Gregorian)",
+  "@languageEnglishLong": {
+    "description": "languageEnglishLong"
+  },
+  "languagePersianHint": "Saturday to Friday • B Nazanin font",
+  "@languagePersianHint": {
+    "description": "languagePersianHint"
+  },
+  "languagePersianLong": "Persian (RTL • Solar Hijri)",
+  "@languagePersianLong": {
+    "description": "languagePersianLong"
+  },
+  "listAnd": " & ",
+  "@listAnd": {
+    "description": "listAnd"
+  },
+  "listSeparator": ", ",
+  "@listSeparator": {
+    "description": "listSeparator"
+  },
+  "liveClass": "Live now",
+  "@liveClass": {
+    "description": "liveClass"
+  },
+  "lockBiometricReason": "Unlock CampusLife",
+  "@lockBiometricReason": {
+    "description": "lockBiometricReason"
+  },
+  "lockSubtitle": "Enter your 4-digit PIN",
+  "@lockSubtitle": {
+    "description": "lockSubtitle"
+  },
+  "lockTitle": "Unlock CampusLife",
+  "@lockTitle": {
+    "description": "lockTitle"
+  },
+  "lockUseBiometric": "Unlock with fingerprint",
+  "@lockUseBiometric": {
+    "description": "lockUseBiometric"
+  },
+  "lockWrongPin": "Wrong PIN, try again",
+  "@lockWrongPin": {
+    "description": "lockWrongPin"
+  },
+  "minutesCount": "{n} min",
+  "@minutesCount": {
+    "description": "minutesCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "navCalendar": "Calendar",
+  "@navCalendar": {
+    "description": "navCalendar"
+  },
+  "navCourses": "Courses",
+  "@navCourses": {
+    "description": "navCourses"
+  },
+  "navHome": "Home",
+  "@navHome": {
+    "description": "navHome"
+  },
+  "navProfile": "Profile",
+  "@navProfile": {
+    "description": "navProfile"
+  },
+  "navTimetable": "Timetable",
+  "@navTimetable": {
+    "description": "navTimetable"
+  },
+  "nextExam": "Next exam",
+  "@nextExam": {
+    "description": "nextExam"
+  },
+  "noActiveActivities": "No active work",
+  "@noActiveActivities": {
+    "description": "noActiveActivities"
+  },
+  "noActiveSemester": "No active semester",
+  "@noActiveSemester": {
+    "description": "noActiveSemester"
+  },
+  "noActiveSemesterMessage": "Define a semester to add its courses and timetable.",
+  "@noActiveSemesterMessage": {
+    "description": "noActiveSemesterMessage"
+  },
+  "noClassesTodayMessage": "No class is scheduled for today in your timetable.",
+  "@noClassesTodayMessage": {
+    "description": "noClassesTodayMessage"
+  },
+  "noClassesTodayTitle": "No classes today",
+  "@noClassesTodayTitle": {
+    "description": "noClassesTodayTitle"
+  },
+  "noDeadlinesMessage": "No unfinished assignment or project phase.",
+  "@noDeadlinesMessage": {
+    "description": "noDeadlinesMessage"
+  },
+  "noDeadlinesTitle": "All caught up",
+  "@noDeadlinesTitle": {
+    "description": "noDeadlinesTitle"
+  },
+  "noSessions": "No weekly sessions",
+  "@noSessions": {
+    "description": "noSessions"
+  },
+  "notFoundMessage": "This item no longer exists.",
+  "@notFoundMessage": {
+    "description": "notFoundMessage"
+  },
+  "notFoundTitle": "Not found",
+  "@notFoundTitle": {
+    "description": "notFoundTitle"
+  },
+  "notifAssignmentTitle": "Deadline: {title}",
+  "@notifAssignmentTitle": {
+    "description": "notifAssignmentTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifBody": "{context} • {time}",
+  "@notifBody": {
+    "description": "notifBody",
+    "placeholders": {
+      "context": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notifChannelDescription": "Deadlines, exams and events",
+  "@notifChannelDescription": {
+    "description": "notifChannelDescription"
+  },
+  "notifChannelName": "Reminders",
+  "@notifChannelName": {
+    "description": "notifChannelName"
+  },
+  "notifEventTitle": "Event: {title}",
+  "@notifEventTitle": {
+    "description": "notifEventTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifExamTitle": "Exam: {title}",
+  "@notifExamTitle": {
+    "description": "notifExamTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPhaseTitle": "Project phase due: {title}",
+  "@notifPhaseTitle": {
+    "description": "notifPhaseTitle",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsDisabledBanner": "Notifications are off. Turn them on in Profile.",
+  "@notificationsDisabledBanner": {
+    "description": "notificationsDisabledBanner"
+  },
+  "notificationsEmptyMessage": "Reminders appear here for deadlines, exams and events.",
+  "@notificationsEmptyMessage": {
+    "description": "notificationsEmptyMessage"
+  },
+  "notificationsEmptyTitle": "No reminders",
+  "@notificationsEmptyTitle": {
+    "description": "notificationsEmptyTitle"
+  },
+  "notificationsFootnote": "Reminders are rescheduled when a deadline changes and cancelled when an item is completed.",
+  "@notificationsFootnote": {
+    "description": "notificationsFootnote"
+  },
+  "notificationsPast": "Sent",
+  "@notificationsPast": {
+    "description": "notificationsPast"
+  },
+  "notificationsPermissionDenied": "Notification permission was denied",
+  "@notificationsPermissionDenied": {
+    "description": "notificationsPermissionDenied"
+  },
+  "notificationsSubtitle": "Local device notifications",
+  "@notificationsSubtitle": {
+    "description": "notificationsSubtitle"
+  },
+  "notificationsTitle": "Reminders & notifications",
+  "@notificationsTitle": {
+    "description": "notificationsTitle"
+  },
+  "notificationsUpcoming": "Upcoming",
+  "@notificationsUpcoming": {
+    "description": "notificationsUpcoming"
+  },
+  "officialDeadline": "Official deadline: {date}",
+  "@officialDeadline": {
+    "description": "officialDeadline",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "officialDeadlineLabel": "Original deadline",
+  "@officialDeadlineLabel": {
+    "description": "officialDeadlineLabel"
+  },
+  "onboardingDescription": "Manage all your classes, assignments, multi-phase projects and exams in one place — no internet needed.",
+  "@onboardingDescription": {
+    "description": "onboardingDescription"
+  },
+  "onboardingFinish": "Finish & open the dashboard",
+  "@onboardingFinish": {
+    "description": "onboardingFinish"
+  },
+  "onboardingNameHint": "e.g. Hossein Ahmadi",
+  "@onboardingNameHint": {
+    "description": "onboardingNameHint"
+  },
+  "onboardingNameLabel": "Your name",
+  "@onboardingNameLabel": {
+    "description": "onboardingNameLabel"
+  },
+  "onboardingSemesterLabel": "Active semester",
+  "@onboardingSemesterLabel": {
+    "description": "onboardingSemesterLabel"
+  },
+  "onboardingSetupDescription": "Pick the default language and display mode you prefer.",
+  "@onboardingSetupDescription": {
+    "description": "onboardingSetupDescription"
+  },
+  "onboardingSetupTitle": "Choose language & appearance",
+  "@onboardingSetupTitle": {
+    "description": "onboardingSetupTitle"
+  },
+  "onboardingSkip": "Go straight to the app without setup",
+  "@onboardingSkip": {
+    "description": "onboardingSkip"
+  },
+  "onboardingStart": "Start setup (step 1 of 2)",
+  "@onboardingStart": {
+    "description": "onboardingStart"
+  },
+  "onboardingTagline": "Smart, unified and fully offline academic life",
+  "@onboardingTagline": {
+    "description": "onboardingTagline"
+  },
+  "onboardingThemeLabel": "Default display mode:",
+  "@onboardingThemeLabel": {
+    "description": "onboardingThemeLabel"
+  },
+  "percent": "{n}%",
+  "@percent": {
+    "description": "percent",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "phaseAdd": "Add phase",
+  "@phaseAdd": {
+    "description": "phaseAdd"
+  },
+  "phaseDeleteMessage": "The phase and its tasks will be deleted.",
+  "@phaseDeleteMessage": {
+    "description": "phaseDeleteMessage"
+  },
+  "phaseEdit": "Edit phase",
+  "@phaseEdit": {
+    "description": "phaseEdit"
+  },
+  "phaseOfTotal": "Phase {n} of {total}",
+  "@phaseOfTotal": {
+    "description": "phaseOfTotal",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "phaseTitleHint": "e.g. Phase 1: Base architecture",
+  "@phaseTitleHint": {
+    "description": "phaseTitleHint"
+  },
+  "phaseTitleLabel": "Phase title",
+  "@phaseTitleLabel": {
+    "description": "phaseTitleLabel"
+  },
+  "phasesEmptyMessage": "Add the first phase with its deadline and tasks.",
+  "@phasesEmptyMessage": {
+    "description": "phasesEmptyMessage"
+  },
+  "phasesEmptyTitle": "No phases yet",
+  "@phasesEmptyTitle": {
+    "description": "phasesEmptyTitle"
+  },
+  "phasesTitle": "Phases ({n})",
+  "@phasesTitle": {
+    "description": "phasesTitle",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "photoChange": "Change photo",
+  "@photoChange": {
+    "description": "photoChange"
+  },
+  "photoPick": "Choose photo",
+  "@photoPick": {
+    "description": "photoPick"
+  },
+  "pickDate": "Pick a date",
+  "@pickDate": {
+    "description": "pickDate"
+  },
+  "pinDisabled": "PIN lock disabled",
+  "@pinDisabled": {
+    "description": "pinDisabled"
+  },
+  "pinDotsLabel": "{entered} of {total} digits entered",
+  "@pinDotsLabel": {
+    "description": "pinDotsLabel",
+    "placeholders": {
+      "entered": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "pinEnabled": "PIN lock enabled",
+  "@pinEnabled": {
+    "description": "pinEnabled"
+  },
+  "pinMismatch": "PINs didn't match, try again",
+  "@pinMismatch": {
+    "description": "pinMismatch"
+  },
+  "pinNewTitle": "Choose a 4-digit PIN",
+  "@pinNewTitle": {
+    "description": "pinNewTitle"
+  },
+  "pinRepeatTitle": "Repeat the PIN",
+  "@pinRepeatTitle": {
+    "description": "pinRepeatTitle"
+  },
+  "prepPercent": "Prep {n}%",
+  "@prepPercent": {
+    "description": "prepPercent",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "privacyBody": "All data stays in the SQLite database on your phone; nothing is sent anywhere.",
+  "@privacyBody": {
+    "description": "privacyBody"
+  },
+  "privacyTitle": "100% private, no server",
+  "@privacyTitle": {
+    "description": "privacyTitle"
+  },
+  "profileEdit": "Edit profile",
+  "@profileEdit": {
+    "description": "profileEdit"
+  },
+  "profileFacultyHint": "e.g. Computer Engineering faculty",
+  "@profileFacultyHint": {
+    "description": "profileFacultyHint"
+  },
+  "profileFacultyLabel": "Faculty",
+  "@profileFacultyLabel": {
+    "description": "profileFacultyLabel"
+  },
+  "profileMajorHint": "e.g. Computer Engineering",
+  "@profileMajorHint": {
+    "description": "profileMajorHint"
+  },
+  "profileMajorLabel": "Major",
+  "@profileMajorLabel": {
+    "description": "profileMajorLabel"
+  },
+  "profileNameLabel": "Full name",
+  "@profileNameLabel": {
+    "description": "profileNameLabel"
+  },
+  "profileNoName": "Add your name",
+  "@profileNoName": {
+    "description": "profileNoName"
+  },
+  "profileStudentIdHint": "Digits only",
+  "@profileStudentIdHint": {
+    "description": "profileStudentIdHint"
+  },
+  "profileStudentIdLabel": "Student ID (optional)",
+  "@profileStudentIdLabel": {
+    "description": "profileStudentIdLabel"
+  },
+  "profileSubtitle": "Academic info & preferences",
+  "@profileSubtitle": {
+    "description": "profileSubtitle"
+  },
+  "profileTitle": "Student profile",
+  "@profileTitle": {
+    "description": "profileTitle"
+  },
+  "progressOf": "Progress: {done} of {total}",
+  "@progressOf": {
+    "description": "progressOf",
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "projectAdd": "New project",
+  "@projectAdd": {
+    "description": "projectAdd"
+  },
+  "projectAllPhasesDone": "All phases completed",
+  "@projectAllPhasesDone": {
+    "description": "projectAllPhasesDone"
+  },
+  "projectDeleteMessage": "The project, its phases, tasks and reminders will be deleted.",
+  "@projectDeleteMessage": {
+    "description": "projectDeleteMessage"
+  },
+  "projectEdit": "Edit project",
+  "@projectEdit": {
+    "description": "projectEdit"
+  },
+  "projectGroup": "Group project",
+  "@projectGroup": {
+    "description": "projectGroup"
+  },
+  "projectGroupHint": "Done in a team",
+  "@projectGroupHint": {
+    "description": "projectGroupHint"
+  },
+  "projectPhaseDue": "{course} • phase due: {date}",
+  "@projectPhaseDue": {
+    "description": "projectPhaseDue",
+    "placeholders": {
+      "course": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "projectPhaseShort": "Project phase {n}",
+  "@projectPhaseShort": {
+    "description": "projectPhaseShort",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "projectSolo": "Individual",
+  "@projectSolo": {
+    "description": "projectSolo"
+  },
+  "projectTitle": "Project",
+  "@projectTitle": {
+    "description": "projectTitle"
+  },
+  "projectTitleHint": "e.g. File system implementation",
+  "@projectTitleHint": {
+    "description": "projectTitleHint"
+  },
+  "projectTitleLabel": "Project title",
+  "@projectTitleLabel": {
+    "description": "projectTitleLabel"
+  },
+  "projectsCount": "{n} projects",
+  "@projectsCount": {
+    "description": "projectsCount",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "projectsEmptyMessage": "Split big projects into phases and tasks.",
+  "@projectsEmptyMessage": {
+    "description": "projectsEmptyMessage"
+  },
+  "projectsEmptyTitle": "No projects",
+  "@projectsEmptyTitle": {
+    "description": "projectsEmptyTitle"
+  },
+  "quickAddTitle": "Quick add",
+  "@quickAddTitle": {
+    "description": "quickAddTitle"
+  },
+  "recordedOn": "Recorded {date}",
+  "@recordedOn": {
+    "description": "recordedOn",
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAt": "Reminder: {time}",
+  "@reminderAt": {
+    "description": "reminderAt",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderAtTime": "At the time",
+  "@reminderAtTime": {
+    "description": "reminderAtTime"
+  },
+  "reminderDaysBefore": "{n} days before",
+  "@reminderDaysBefore": {
+    "description": "reminderDaysBefore",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderFired": "Sent",
+  "@reminderFired": {
+    "description": "reminderFired"
+  },
+  "reminderHoursBefore": "{n} hours before",
+  "@reminderHoursBefore": {
+    "description": "reminderHoursBefore",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderLabel": "Reminder",
+  "@reminderLabel": {
+    "description": "reminderLabel"
+  },
+  "reminderMinutesBefore": "{n} minutes before",
+  "@reminderMinutesBefore": {
+    "description": "reminderMinutesBefore",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reminderNone": "No reminder",
+  "@reminderNone": {
+    "description": "reminderNone"
+  },
+  "repeatWeekly": "Repeat weekly",
+  "@repeatWeekly": {
+    "description": "repeatWeekly"
+  },
+  "repeatWeeklyHint": "Shown every week of the semester",
+  "@repeatWeeklyHint": {
+    "description": "repeatWeeklyHint"
+  },
+  "resetBody": "Start over with demo data, or delete everything.",
+  "@resetBody": {
+    "description": "resetBody"
+  },
+  "resetDemoConfirm": "Reset to demo data",
+  "@resetDemoConfirm": {
+    "description": "resetDemoConfirm"
+  },
+  "resetDemoMessage": "All current data will be replaced with the demo semester.",
+  "@resetDemoMessage": {
+    "description": "resetDemoMessage"
+  },
+  "resetDemoTitle": "Reset to demo data?",
+  "@resetDemoTitle": {
+    "description": "resetDemoTitle"
+  },
+  "resetDone": "Demo data restored",
+  "@resetDone": {
+    "description": "resetDone"
+  },
+  "resetTitle": "Reset",
+  "@resetTitle": {
+    "description": "resetTitle"
+  },
+  "savedMessage": "Saved",
+  "@savedMessage": {
+    "description": "savedMessage"
+  },
+  "searchEmptyMessage": "Nothing in your courses or assignments matches this search",
+  "@searchEmptyMessage": {
+    "description": "searchEmptyMessage"
+  },
+  "searchEmptyTitle": "No results found",
+  "@searchEmptyTitle": {
+    "description": "searchEmptyTitle"
+  },
+  "searchHint": "Search a course, assignment or event…",
+  "@searchHint": {
+    "description": "searchHint"
+  },
+  "searchStartMessage": "Or pick a category to see everything in it.",
+  "@searchStartMessage": {
+    "description": "searchStartMessage"
+  },
+  "searchStartTitle": "Start typing",
+  "@searchStartTitle": {
+    "description": "searchStartTitle"
+  },
+  "searchSubtitle": "Courses, assignments, projects, exams & events",
+  "@searchSubtitle": {
+    "description": "searchSubtitle"
+  },
+  "searchTitle": "Global search",
+  "@searchTitle": {
+    "description": "searchTitle"
+  },
+  "selectPlaceholder": "Select…",
+  "@selectPlaceholder": {
+    "description": "selectPlaceholder"
+  },
+  "semesterArchived": "Semester archived",
+  "@semesterArchived": {
+    "description": "semesterArchived"
+  },
+  "semesterCreate": "Define a new semester",
+  "@semesterCreate": {
+    "description": "semesterCreate"
+  },
+  "semesterCreateHint": "The current semester (if any) is archived and the new one starts empty.",
+  "@semesterCreateHint": {
+    "description": "semesterCreateHint"
+  },
+  "semesterCreated": "New semester started",
+  "@semesterCreated": {
+    "description": "semesterCreated"
+  },
+  "semesterEdit": "Edit semester",
+  "@semesterEdit": {
+    "description": "semesterEdit"
+  },
+  "semesterEndLabel": "End date",
+  "@semesterEndLabel": {
+    "description": "semesterEndLabel"
+  },
+  "semesterGpaHint": "e.g. 18.45",
+  "@semesterGpaHint": {
+    "description": "semesterGpaHint"
+  },
+  "semesterGpaLabel": "Term GPA (optional)",
+  "@semesterGpaLabel": {
+    "description": "semesterGpaLabel"
+  },
+  "semesterLabel": "Semester",
+  "@semesterLabel": {
+    "description": "semesterLabel"
+  },
+  "semesterStartLabel": "Start date",
+  "@semesterStartLabel": {
+    "description": "semesterStartLabel"
+  },
+  "semesterStats": "Courses: {n} • total credits: {credits}",
+  "@semesterStats": {
+    "description": "semesterStats",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "credits": {
+        "type": "String"
+      }
+    }
+  },
+  "semesterTitleHint": "e.g. Fall 2026",
+  "@semesterTitleHint": {
+    "description": "semesterTitleHint"
+  },
+  "semesterTitleLabel": "Semester title",
+  "@semesterTitleLabel": {
+    "description": "semesterTitleLabel"
+  },
+  "semestersSubtitle": "Archive & start a new term",
+  "@semestersSubtitle": {
+    "description": "semestersSubtitle"
+  },
+  "semestersTitle": "Semester management",
+  "@semestersTitle": {
+    "description": "semestersTitle"
+  },
+  "sessionAdd": "Add class session",
+  "@sessionAdd": {
+    "description": "sessionAdd"
+  },
+  "sessionCourseInfo": "Instructor: {instructor} • colour comes from the course",
+  "@sessionCourseInfo": {
+    "description": "sessionCourseInfo",
+    "placeholders": {
+      "instructor": {
+        "type": "String"
+      }
+    }
+  },
+  "sessionDeleteMessage": "This weekly session will be removed from the timetable.",
+  "@sessionDeleteMessage": {
+    "description": "sessionDeleteMessage"
+  },
+  "sessionEdit": "Edit session",
+  "@sessionEdit": {
+    "description": "sessionEdit"
+  },
+  "settingsBiometric": "Fingerprint unlock",
+  "@settingsBiometric": {
+    "description": "settingsBiometric"
+  },
+  "settingsBiometricHint": "Use fingerprint on the lock screen",
+  "@settingsBiometricHint": {
+    "description": "settingsBiometricHint"
+  },
+  "settingsBiometricNeedsPin": "Turn on the PIN lock first",
+  "@settingsBiometricNeedsPin": {
+    "description": "settingsBiometricNeedsPin"
+  },
+  "settingsDefaultReminder": "Default reminder time",
+  "@settingsDefaultReminder": {
+    "description": "settingsDefaultReminder"
+  },
+  "settingsExactAlarms": "Exact reminder times",
+  "@settingsExactAlarms": {
+    "description": "settingsExactAlarms"
+  },
+  "settingsExactAlarmsHint": "Allow \"Alarms & reminders\" so reminders fire on time",
+  "@settingsExactAlarmsHint": {
+    "description": "settingsExactAlarmsHint"
+  },
+  "settingsFirstDay": "First day of week",
+  "@settingsFirstDay": {
+    "description": "settingsFirstDay"
+  },
+  "settingsLanguage": "Language & calendar",
+  "@settingsLanguage": {
+    "description": "settingsLanguage"
+  },
+  "settingsNotifications": "Notifications",
+  "@settingsNotifications": {
+    "description": "settingsNotifications"
+  },
+  "settingsNotificationsGroup": "Notifications & reminders",
+  "@settingsNotificationsGroup": {
+    "description": "settingsNotificationsGroup"
+  },
+  "settingsNotificationsHint": "Remind me before deadlines, exams and events",
+  "@settingsNotificationsHint": {
+    "description": "settingsNotificationsHint"
+  },
+  "settingsPin": "PIN lock",
+  "@settingsPin": {
+    "description": "settingsPin"
+  },
+  "settingsSecurityGroup": "Security & sign-in",
+  "@settingsSecurityGroup": {
+    "description": "settingsSecurityGroup"
+  },
+  "settingsTheme": "Appearance",
+  "@settingsTheme": {
+    "description": "settingsTheme"
+  },
+  "sizeKb": "{n} KB",
+  "@sizeKb": {
+    "description": "sizeKb",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sizeMb": "{n} MB",
+  "@sizeMb": {
+    "description": "sizeMb",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "splashLoading": "Loading…",
+  "@splashLoading": {
+    "description": "splashLoading"
+  },
+  "splashVersion": "CampusLife v1.0",
+  "@splashVersion": {
+    "description": "splashVersion"
+  },
+  "startTimeLabel": "Start",
+  "@startTimeLabel": {
+    "description": "startTimeLabel"
+  },
+  "stateOff": "Off",
+  "@stateOff": {
+    "description": "stateOff"
+  },
+  "stateOn": "On",
+  "@stateOn": {
+    "description": "stateOn"
+  },
+  "statusCompleted": "Completed",
+  "@statusCompleted": {
+    "description": "statusCompleted"
+  },
+  "statusExtended": "Extended",
+  "@statusExtended": {
+    "description": "statusExtended"
+  },
+  "statusInProgress": "In progress",
+  "@statusInProgress": {
+    "description": "statusInProgress"
+  },
+  "statusLabel": "Status",
+  "@statusLabel": {
+    "description": "statusLabel"
+  },
+  "statusNotStarted": "Not started",
+  "@statusNotStarted": {
+    "description": "statusNotStarted"
+  },
+  "statusOverdue": "Overdue",
+  "@statusOverdue": {
+    "description": "statusOverdue"
+  },
+  "storageBody": "Database size: {size} • {records} records ({courses} courses, {assignments} assignments, {exams} exams, {events} events)",
+  "@storageBody": {
+    "description": "storageBody",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "records": {
+        "type": "String"
+      },
+      "courses": {
+        "type": "String"
+      },
+      "assignments": {
+        "type": "String"
+      },
+      "exams": {
+        "type": "String"
+      },
+      "events": {
+        "type": "String"
+      }
+    }
+  },
+  "storageTitle": "Local storage:",
+  "@storageTitle": {
+    "description": "storageTitle"
+  },
+  "studentIdValue": "Student ID: {id}",
+  "@studentIdValue": {
+    "description": "studentIdValue",
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "tabAssignments": "Assignments",
+  "@tabAssignments": {
+    "description": "tabAssignments"
+  },
+  "tabExams": "Exams",
+  "@tabExams": {
+    "description": "tabExams"
+  },
+  "tabOverview": "Overview",
+  "@tabOverview": {
+    "description": "tabOverview"
+  },
+  "tabProjects": "Projects",
+  "@tabProjects": {
+    "description": "tabProjects"
+  },
+  "taskAdd": "Add task",
+  "@taskAdd": {
+    "description": "taskAdd"
+  },
+  "taskHint": "e.g. Design the inode table",
+  "@taskHint": {
+    "description": "taskHint"
+  },
+  "tasksHeader": "Tasks ({done} of {total}):",
+  "@tasksHeader": {
+    "description": "tasksHeader",
+    "placeholders": {
+      "done": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksLabel": "Tasks",
+  "@tasksLabel": {
+    "description": "tasksLabel"
+  },
+  "themeDark": "Dark",
+  "@themeDark": {
+    "description": "themeDark"
+  },
+  "themeLight": "Light",
+  "@themeLight": {
+    "description": "themeLight"
+  },
+  "themeSystem": "System",
+  "@themeSystem": {
+    "description": "themeSystem"
+  },
+  "timeLabel": "Time",
+  "@timeLabel": {
+    "description": "timeLabel"
+  },
+  "timeLeftLabel": "Time left",
+  "@timeLeftLabel": {
+    "description": "timeLeftLabel"
+  },
+  "timetableConflict": "Time overlap with another class",
+  "@timetableConflict": {
+    "description": "timetableConflict"
+  },
+  "timetableConflictHint": "Overlapping sessions are allowed but highlighted.",
+  "@timetableConflictHint": {
+    "description": "timetableConflictHint"
+  },
+  "timetableDayView": "Day list",
+  "@timetableDayView": {
+    "description": "timetableDayView"
+  },
+  "timetableEmptyMessage": "Build your timetable by adding class times",
+  "@timetableEmptyMessage": {
+    "description": "timetableEmptyMessage"
+  },
+  "timetableEmptyTitle": "Empty timetable",
+  "@timetableEmptyTitle": {
+    "description": "timetableEmptyTitle"
+  },
+  "timetableNoClassesDay": "No classes on {day}",
+  "@timetableNoClassesDay": {
+    "description": "timetableNoClassesDay",
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "timetableNoClassesDayMessage": "Tap + to add a session for this day.",
+  "@timetableNoClassesDayMessage": {
+    "description": "timetableNoClassesDayMessage"
+  },
+  "timetableTitle": "Weekly timetable",
+  "@timetableTitle": {
+    "description": "timetableTitle"
+  },
+  "timetableWeekView": "Week grid",
+  "@timetableWeekView": {
+    "description": "timetableWeekView"
+  },
+  "today": "Today",
+  "@today": {
+    "description": "today"
+  },
+  "todayClasses": "Today's classes ({n})",
+  "@todayClasses": {
+    "description": "todayClasses",
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "topicFieldHint": "e.g. AVL rotations",
+  "@topicFieldHint": {
+    "description": "topicFieldHint"
+  },
+  "topicFieldLabel": "Topic (optional)",
+  "@topicFieldLabel": {
+    "description": "topicFieldLabel"
+  },
+  "topicLabel": "Topic: {topic}",
+  "@topicLabel": {
+    "description": "topicLabel",
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "typeAssignment": "Assignment",
+  "@typeAssignment": {
+    "description": "typeAssignment"
+  },
+  "typeClass": "Class",
+  "@typeClass": {
+    "description": "typeClass"
+  },
+  "typeCourse": "Course",
+  "@typeCourse": {
+    "description": "typeCourse"
+  },
+  "typeEvent": "Event",
+  "@typeEvent": {
+    "description": "typeEvent"
+  },
+  "typeExam": "Exam",
+  "@typeExam": {
+    "description": "typeExam"
+  },
+  "typePhase": "Project phase",
+  "@typePhase": {
+    "description": "typePhase"
+  },
+  "typeProject": "Project",
+  "@typeProject": {
+    "description": "typeProject"
+  },
+  "upcomingDeadlines": "Deadlines & tasks",
+  "@upcomingDeadlines": {
+    "description": "upcomingDeadlines"
+  },
+  "validationEndAfterStart": "The end must be after the start",
+  "@validationEndAfterStart": {
+    "description": "validationEndAfterStart"
+  },
+  "validationGpa": "Enter a number between 0 and 20",
+  "@validationGpa": {
+    "description": "validationGpa"
+  },
+  "validationRequired": "Required",
+  "@validationRequired": {
+    "description": "validationRequired"
+  },
+  "viewSchedule": "Full schedule",
+  "@viewSchedule": {
+    "description": "viewSchedule"
+  },
+  "weeklySessions": "Weekly sessions",
+  "@weeklySessions": {
+    "description": "weeklySessions"
+  },
+  "welcomeTitle": "Welcome to CampusLife",
+  "@welcomeTitle": {
+    "description": "welcomeTitle"
+  },
+  "wipeConfirm": "Delete all data",
+  "@wipeConfirm": {
+    "description": "wipeConfirm"
+  },
+  "wipeDone": "All data deleted",
+  "@wipeDone": {
+    "description": "wipeDone"
+  },
+  "wipeMessage": "Every semester, course, activity and event will be deleted permanently.",
+  "@wipeMessage": {
+    "description": "wipeMessage"
+  },
+  "wipeTitle": "Delete all data?",
+  "@wipeTitle": {
+    "description": "wipeTitle"
+  }
+}
