@@ -1,0 +1,100 @@
+name: campuslife
+description: "CampusLife — an offline academic-life planner for students (Sharif MP 14051, HW2)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+  flutter: ">=3.27.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Pinned by flutter_localizations; "any" lets the SDK choose the right version.
+  intl: any
+
+  # State management (plain providers, no codegen)
+  flutter_riverpod: ^2.6.1
+  # Navigation (StatefulShellRoute for the bottom nav)
+  go_router: ^14.8.1
+
+  # Local database (the only codegen step)
+  drift: ^2.22.0
+  drift_flutter: ^0.2.1
+  path_provider: ^2.1.4
+  path: any
+
+  # Solar Hijri calendar
+  shamsi_date: ^1.1.1
+
+  # Settings store
+  shared_preferences: ^2.3.2
+
+  # Local notifications. "timezone: any" lets pub pick the version the plugin needs.
+  flutter_local_notifications: ^18.0.1
+  timezone: any
+
+  # Backup export / import, images, lock screen
+  share_plus: ^10.1.4
+  file_picker: ^8.1.4
+  image_picker: ^1.1.2
+  local_auth: ^2.3.0
+  crypto: ^3.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.22.0
+  build_runner: ^2.4.13
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - assets/images/
+
+  fonts:
+    - family: BNazanin
+      fonts:
+        - asset: assets/fonts/BNazanin-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BNazanin-Bold.ttf
+          weight: 700
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-Bold.ttf
+          weight: 700
+
+# dart run flutter_launcher_icons
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: false
+  image_path: "assets/images/logo.png"
+  min_sdk_android: 23
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo_foreground.png"
+
+# dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#F8FAFC"
+  color_dark: "#10141D"
+  image: assets/images/logo_foreground.png
+  image_dark: assets/images/logo_foreground.png
+  android_12:
+    image: assets/images/splash_android12.png
+    image_dark: assets/images/splash_android12.png
+    color: "#F8FAFC"
+    color_dark: "#10141D"
+  android: true
+  ios: false
+  web: false
