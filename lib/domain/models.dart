@@ -246,7 +246,8 @@ class WorkItem {
   double get progress => assignment?.progress ?? phase!.progress;
   int get doneCount => assignment?.doneCount ?? phase!.doneCount;
   int get totalCount => assignment?.totalCount ?? phase!.totalCount;
-  DateTime? get extendedDeadline => assignment?.extendedDeadline ?? phase!.extendedDeadline;
+  DateTime? get extendedDeadline =>
+      isAssignment ? assignment!.extendedDeadline : phase!.extendedDeadline;
   ActivityStatus statusAt(DateTime now) =>
       assignment?.statusAt(now) ?? phase!.statusAt(now);
 }
