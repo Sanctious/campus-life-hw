@@ -1,4 +1,4 @@
-/// Storage-backed enums. `storage` is the exact TEXT value kept in SQLite.
+// Storage-backed enums. `storage` is the exact TEXT value kept in SQLite.
 
 enum ExamType {
   midterm('midterm'),

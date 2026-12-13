@@ -92,7 +92,7 @@ class BackupService {
     try {
       final dir = await getApplicationDocumentsDirectory();
       final file = File(p.join(dir.path, '${AppDatabase.fileName}.sqlite'));
-      if (await file.exists()) return file.length();
+      if (await file.exists()) return await file.length();
     } on Exception {
       return null;
     }
