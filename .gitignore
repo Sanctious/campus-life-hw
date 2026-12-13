@@ -36,6 +36,10 @@ lib/core/l10n/generated/
 
 # Android
 android/local.properties
+android/build/
+android/.kotlin/
+android/app/.cxx/
+**/GeneratedPluginRegistrant.java
 android/.gradle/
 android/app/debug
 android/app/profile
