@@ -47,6 +47,7 @@ class _TimetableScreenState extends ConsumerState<TimetableScreen> {
       floatingActionButton: semester == null
           ? null
           : FloatingActionButton(
+              heroTag: null, // several tabs keep a FAB alive at once
               tooltip: l10n.sessionAdd,
               onPressed: () => context.push(Routes.sessionNew(day: day)),
               child: const Icon(Icons.add_rounded),

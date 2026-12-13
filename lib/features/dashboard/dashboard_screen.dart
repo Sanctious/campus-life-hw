@@ -36,6 +36,7 @@ class DashboardScreen extends ConsumerWidget {
     final now = ref.watch(nowProvider);
     return Scaffold(
       floatingActionButton: FloatingActionButton(
+        heroTag: null, // several tabs keep a FAB alive at once
         tooltip: l10n.quickAddTitle,
         onPressed: () => showQuickAddSheet(context),
         child: const Icon(Icons.add_rounded),

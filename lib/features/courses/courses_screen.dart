@@ -59,6 +59,7 @@ class _CoursesScreenState extends ConsumerState<CoursesScreen> {
       floatingActionButton: semester == null
           ? null
           : FloatingActionButton(
+              heroTag: null, // several tabs keep a FAB alive at once
               tooltip: l10n.courseAdd,
               onPressed: () => context.push(Routes.courseNew),
               child: const Icon(Icons.add_rounded),

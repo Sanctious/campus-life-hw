@@ -176,6 +176,7 @@ class _CalendarScreenState extends ConsumerState<CalendarScreen> {
 
     return Scaffold(
       floatingActionButton: FloatingActionButton(
+        heroTag: null, // several tabs keep a FAB alive at once
         tooltip: l10n.eventAdd,
         onPressed: () => context.push(Routes.eventNew(date: DateUtilsX.atMinutes(selected, 10 * 60))),
         child: const Icon(Icons.add_rounded),
