@@ -1,5 +1,4 @@
 import 'dart:convert';
-import 'dart:io';
 
 import 'package:file_picker/file_picker.dart';
 import 'package:flutter/material.dart';
@@ -47,26 +46,19 @@ class _DataManagementScreenState extends ConsumerState<DataManagementScreen> {
   Future<void> _export() => _run(() async {
         final l10n = context.l10n;
         final file = await ref.read(backupServiceProvider).writeExportFile();
-        await Share.shareXFiles(
-          [XFile(file.path, mimeType: 'application/json')],
+        await SharePlus.instance.share(ShareParams(
+          files: [XFile(file.path, mimeType: 'application/json')],
           subject: l10n.exportShareSubject,
-        );
+        ));
         if (mounted) showAppSnackBar(context, l10n.exportDone);
       });
 
   Future<void> _import() => _run(() async {
         final l10n = context.l10n;
-        final picked = await FilePicker.platform.pickFiles(type: FileType.any, withData: true);
-        if (picked == null || picked.files.isEmpty) return;
-        final f = picked.files.first;
-        final String content;
-        if (f.bytes != null) {
-          content = utf8.decode(f.bytes!, allowMalformed: true);
-        } else if (f.path != null) {
-          content = await File(f.path!).readAsString();
-        } else {
-          return;
-        }
+        final picked = await FilePicker.pickFiles(type: FileType.any);
+        if (picked.isEmpty) return;
+        final f = picked.first;
+        final content = utf8.decode(await f.xFile.readAsBytes(), allowMalformed: true);
         final service = ref.read(backupServiceProvider);
         final BackupSnapshot snapshot;
         try {
