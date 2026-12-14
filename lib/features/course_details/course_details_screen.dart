@@ -32,6 +32,16 @@ class CourseDetailsScreen extends ConsumerStatefulWidget {
 class _CourseDetailsScreenState extends ConsumerState<CourseDetailsScreen> {
   late int _tab = widget.initialTab.clamp(0, 3).toInt();
 
+  /// The route can be re-entered with another `?tab=` (e.g. a notification
+  /// tap while this course is open) — follow it instead of keeping the old tab.
+  @override
+  void didUpdateWidget(CourseDetailsScreen oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (widget.initialTab != oldWidget.initialTab) {
+      _tab = widget.initialTab.clamp(0, 3).toInt();
+    }
+  }
+
   void _add(CourseDetail d) {
     switch (_tab) {
       case 0:
