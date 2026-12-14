@@ -7,7 +7,43 @@
 - Stack: Flutter · Riverpod (plain providers) · go_router · Drift/SQLite · shamsi_date ·
   flutter_local_notifications · local_auth.
 
-## 2. Code structure (2 min) — show `README.md` diagram + folder map
+## 2. Code structure (2 min) — show the diagram + folder map below
+
+```
+UI (features/*) ──watch/read──▶ Riverpod providers ──▶ Repositories ──▶ Drift DAOs ──▶ SQLite
+                                         │                   │
+                                         │                   └─▶ ReminderSync ─▶ NotificationService
+                                         └─▶ SettingsController ─▶ shared_preferences
+```
+
+**Folder map**
+
+```
+lib/
+  main.dart, app.dart              ProviderScope, MaterialApp.router, theme/locale, lifecycle
+  core/
+    theme/      app_tokens (generated), app_theme (M3 L/D), status_colors, typography
+    router/     routes (all paths), app_router (redirects + shell), shell_scaffold
+    l10n/       app_en.arb, app_fa.arb, l10n_ext (context.l10n / context.fmt), labels
+    utils/      calendar_math (Jalali/Gregorian months), date_formatter, date_utils, digits
+    widgets/    AppCard, Pill/StatusChip, PrimaryButton, AppTextField, AppSearchBar,
+                AppTopBar, AppBottomNav, SegmentedTabs, ChipPill, EmptyState, dialogs,
+                MonthGrid/WeekStrip, Jalali date picker, form fields
+  data/
+    db/         app_database (+ indexes, migration), tables/, daos/, seed (demo data)
+    repositories/ semester, course, activity, event, profile, overview (dashboard/calendar/search)
+    backup/     backup_codec (pure JSON ⇄ snapshot), backup_service (export/import/reset)
+    settings/   AppSettings + SettingsStore (shared_preferences)
+    providers.dart  infrastructure + repository + settings + clock providers
+  domain/       status.dart (pure rules), models.dart (read models), enums.dart
+  services/     notification_service, reminder_sync, lock_service, image_store
+  features/     dashboard, timetable, courses, course_details, activities, calendar, events,
+                profile, notifications, semesters, data_management, search, onboarding,
+                splash, lock
+test/           status_test, jalali_test, backup_codec_test, database_test (in-memory SQLite)
+tool/           gen_tokens.py
+```
+
 - **Layers**: UI → providers → repositories → DAOs → SQLite. No DB calls in widgets.
 - **Reactive repositories**: one `watchDatabase()` helper re-runs a loader after every write,
   so every screen updates live (toggle a checklist item → dashboard, calendar and course card
