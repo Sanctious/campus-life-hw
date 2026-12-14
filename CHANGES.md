@@ -158,3 +158,9 @@ All tables/columns of Schema §2 are kept with the same names. Additions:
     threw for every assignment without an extension. It now branches on `isAssignment`.
 47. **FAB hero tags.** The five tabs keep their screens alive, so their FABs use
     `heroTag: null` to avoid duplicate hero tags during navigation.
+48. **Reminder history.** Re-syncing reminders (on every start-up) used to delete the
+    sent ones too, so the notifications center lost its "sent" list. Past reminders are now
+    marked fired and kept; only pending ones are replaced. The notification-id index is
+    therefore not unique.
+49. **FAB shape** follows the design (circular / pill, radius 24) instead of a 16 px square.
+
