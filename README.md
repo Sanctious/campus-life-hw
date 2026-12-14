@@ -60,7 +60,7 @@ lib/
   features/     dashboard, timetable, courses, course_details, activities, calendar, events,
                 profile, notifications, semesters, data_management, search, onboarding,
                 splash, lock
-test/           status_test, jalali_test, backup_codec_test (pure Dart, no DB/plugins)
+test/           status_test, jalali_test, backup_codec_test, database_test (in-memory SQLite)
 tool/           gen_tokens.py
 ```
 
