@@ -52,7 +52,7 @@ class AppDatabase extends _$AppDatabase {
   @override
   int get schemaVersion => 1;
 
-  /// Indexes on FK and date columns (+ the unique notification id).
+  /// Indexes on FK and date columns (+ the notification id).
   static const List<String> _indexStatements = [
     'CREATE INDEX IF NOT EXISTS idx_courses_semester ON courses (semester_id)',
     'CREATE INDEX IF NOT EXISTS idx_sessions_course ON timetable_sessions (course_id)',
@@ -71,7 +71,7 @@ class AppDatabase extends _$AppDatabase {
     'CREATE INDEX IF NOT EXISTS idx_extensions_target ON deadline_extensions (activity_type, activity_id)',
     'CREATE INDEX IF NOT EXISTS idx_reminders_target ON reminders (target_type, target_id)',
     'CREATE INDEX IF NOT EXISTS idx_reminders_fire_at ON reminders (fire_at)',
-    'CREATE UNIQUE INDEX IF NOT EXISTS idx_reminders_notification ON reminders (notification_id)',
+    'CREATE INDEX IF NOT EXISTS idx_reminders_notification ON reminders (notification_id)',
   ];
 
   @override

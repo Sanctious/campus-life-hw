@@ -23,6 +23,16 @@ class RemindersDao extends DatabaseAccessor<AppDatabase> with _$RemindersDaoMixi
 
   Future<void> deleteAll() => delete(reminders).go();
 
+  /// Deletes reminders that have not fired yet (fired ones are history).
+  Future<void> deletePending() => (delete(reminders)..where((r) => r.isFired.equals(false))).go();
+
+  Future<void> deletePendingFor(String targetType, int targetId) => (delete(reminders)
+        ..where((r) =>
+            r.targetType.equals(targetType) &
+            r.targetId.equals(targetId) &
+            r.isFired.equals(false)))
+      .go();
+
   /// Marks reminders whose time has passed as fired.
   Future<void> markFiredBefore(int epochMs) =>
       (update(reminders)..where((r) => r.fireAt.isSmallerOrEqualValue(epochMs)))

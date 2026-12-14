@@ -65,12 +65,15 @@ class ReminderSync {
     );
   }
 
+  /// Cancels the item's pending reminder. Reminders that already fired stay
+  /// in the table as history for the notifications center.
   Future<void> cancelTarget(TargetType type, int targetId) async {
+    await markFired();
     final existing = await _db.remindersDao.remindersFor(type.storage, targetId);
-    for (final r in existing) {
+    for (final r in existing.where((r) => !r.isFired)) {
       await _notifications.cancel(r.notificationId);
     }
-    await _db.remindersDao.deleteFor(type.storage, targetId);
+    await _db.remindersDao.deletePendingFor(type.storage, targetId);
   }
 
   /// Cancels reminders whose target row was deleted (e.g. by a cascade).
@@ -131,9 +134,11 @@ class ReminderSync {
     }
   }
 
+  /// Cancels every pending reminder; fired ones are kept as history.
   Future<void> cancelAll() async {
+    await markFired();
     await _notifications.cancelAll();
-    await _db.remindersDao.deleteAll();
+    await _db.remindersDao.deletePending();
   }
 
   /// Marks past reminders as fired (for the notifications center).

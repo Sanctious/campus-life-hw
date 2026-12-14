@@ -188,7 +188,7 @@ class Reminders extends Table {
   IntColumn get targetId => integer()();
   IntColumn get fireAt => integer()();
 
-  /// Unique (enforced by an index created in onCreate).
+  /// Deterministic per target, so fired history rows may share it.
   IntColumn get notificationId => integer()();
   BoolColumn get isFired => boolean().withDefault(const Constant(false))();
   IntColumn get createdAt => integer()();
