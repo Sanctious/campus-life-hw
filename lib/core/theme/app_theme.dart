@@ -59,9 +59,8 @@ abstract final class AppTheme {
         backgroundColor: t.primary,
         foregroundColor: t.onPrimary,
         elevation: 2,
-        shape: const RoundedRectangleBorder(
-          borderRadius: BorderRadius.all(Radius.circular(AppRadius.lg)),
-        ),
+        // Design: circular FAB / pill-shaped extended FAB (radius 24).
+        shape: const StadiumBorder(),
       ),
       snackBarTheme: SnackBarThemeData(
         behavior: SnackBarBehavior.floating,
