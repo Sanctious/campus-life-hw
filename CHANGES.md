@@ -164,3 +164,7 @@ All tables/columns of Schema §2 are kept with the same names. Additions:
     therefore not unique.
 49. **FAB shape** follows the design (circular / pill, radius 24) instead of a 16 px square.
 
+50. **Splash layout.** The splash column shrank to its widest child and sat at the start
+    edge (left half in English); it now spans the full width so everything is centred.
+51. **Course details tab.** Re-entering a course with another `?tab=` (e.g. from a
+    notification while the course is open) now switches to that tab.

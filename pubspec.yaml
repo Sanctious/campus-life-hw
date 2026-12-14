@@ -1,7 +1,7 @@
 name: campuslife
 description: "CampusLife — an offline academic-life planner for students (Sharif MP 14051, HW2)."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.2.0+3
 
 environment:
   sdk: ^3.6.0
