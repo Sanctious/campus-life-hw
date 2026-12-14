@@ -64,59 +64,64 @@ class SplashScreen extends ConsumerWidget {
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsetsDirectional.fromSTEB(32, 40, 32, 56),
-          child: Column(
-            children: [
-              Text(
-                l10n.splashVersion,
-                style: context.text.labelMedium?.copyWith(
-                  fontFamily: AppFonts.latin,
-                  color: t.disabled,
-                  fontWeight: FontWeight.w500,
-                ),
-              ),
-              const Spacer(),
-              Container(
-                width: 148,
-                height: 148,
-                padding: const EdgeInsets.all(18),
-                decoration: BoxDecoration(
-                  color: t.surface,
-                  borderRadius: BorderRadius.circular(AppRadius.xxl * 1.5),
-                  border: Border.all(color: t.outlineVariant),
-                ),
-                child: Image.asset('assets/images/logo.png', fit: BoxFit.contain),
-              ),
-              const SizedBox(height: AppSpacing.s16),
-              Text(l10n.appBrandName, style: context.text.displayMedium),
-              const SizedBox(height: AppSpacing.s8),
-              Text(
-                l10n.brandLatin,
-                style: context.text.labelLarge?.copyWith(
-                  fontFamily: AppFonts.latin,
-                  fontSize: 13,
-                  fontWeight: FontWeight.w700,
-                  color: t.primary,
-                ),
-              ),
-              const Spacer(),
-              if (boot.hasError)
-                ErrorView(error: boot.error!)
-              else ...[
-                SizedBox(
-                  width: 180,
-                  child: ClipRRect(
-                    borderRadius: BorderRadius.circular(AppRadius.xs),
-                    child: LinearProgressIndicator(
-                      minHeight: 5,
-                      color: t.primary,
-                      backgroundColor: t.surfaceContainerHighest,
-                    ),
+          // Full width: otherwise the column shrinks to its widest child and
+          // sits at the start edge instead of centring on the screen.
+          child: SizedBox(
+            width: double.infinity,
+            child: Column(
+              children: [
+                Text(
+                  l10n.splashVersion,
+                  style: context.text.labelMedium?.copyWith(
+                    fontFamily: AppFonts.latin,
+                    color: t.disabled,
+                    fontWeight: FontWeight.w500,
                   ),
                 ),
-                const SizedBox(height: AppSpacing.s12),
-                Text(l10n.splashLoading, style: context.text.bodySmall?.copyWith(fontSize: 12)),
+                const Spacer(),
+                Container(
+                  width: 148,
+                  height: 148,
+                  padding: const EdgeInsets.all(18),
+                  decoration: BoxDecoration(
+                    color: t.surface,
+                    borderRadius: BorderRadius.circular(AppRadius.xxl * 1.5),
+                    border: Border.all(color: t.outlineVariant),
+                  ),
+                  child: Image.asset('assets/images/logo.png', fit: BoxFit.contain),
+                ),
+                const SizedBox(height: AppSpacing.s16),
+                Text(l10n.appBrandName, style: context.text.displayMedium),
+                const SizedBox(height: AppSpacing.s8),
+                Text(
+                  l10n.brandLatin,
+                  style: context.text.labelLarge?.copyWith(
+                    fontFamily: AppFonts.latin,
+                    fontSize: 13,
+                    fontWeight: FontWeight.w700,
+                    color: t.primary,
+                  ),
+                ),
+                const Spacer(),
+                if (boot.hasError)
+                  ErrorView(error: boot.error!)
+                else ...[
+                  SizedBox(
+                    width: 180,
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(AppRadius.xs),
+                      child: LinearProgressIndicator(
+                        minHeight: 5,
+                        color: t.primary,
+                        backgroundColor: t.surfaceContainerHighest,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: AppSpacing.s12),
+                  Text(l10n.splashLoading, style: context.text.bodySmall?.copyWith(fontSize: 12)),
+                ],
               ],
-            ],
+            ),
           ),
         ),
       ),
